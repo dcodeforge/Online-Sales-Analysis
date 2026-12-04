@@ -50,8 +50,6 @@ The dataset contains transaction-level information, including:
 
 **Cleaned dataset:** 47,293 records.
 
-*Note: The dataset is not included in this repository. Download it from Kaggle before running the notebook.*
-
 ## 4. Tools and Technologies
 
 | Technology | Purpose |
