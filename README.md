@@ -225,6 +225,6 @@ Overall, this project strengthened practical skills in Python programming, data 
 
 **Divyashree S A**
 
-GitHub: @dcodeforge
+GitHub: [@dcodeforge](https://github.com/dcodeforge)
 
 ⭐ If you find this project useful, consider giving the repository a star!
