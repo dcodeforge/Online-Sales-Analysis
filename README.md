@@ -27,8 +27,6 @@ A Random Forest Regression model is also implemented as a beginner-level demonst
 
 ## 3. Dataset
 
-**Source:** [Online Sales Dataset – Kaggle](https://www.kaggle.com/datasets/yusufdelikkaya/online-sales-dataset)
-
 The dataset contains transaction-level information, including:
 
 - Invoice Number
